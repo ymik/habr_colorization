@@ -2,7 +2,7 @@
 
 **English summary.** This repository contains data and charts for a study of how the cover images of Habr articles changed from 2006 to 2026: brightness, saturation, how much of a cover is coloured, hues, aspect ratio and image type. It is the **full corpus** of published Habr articles that have a usable cover: **364 869 covers** (almost all of them from 2009 onward; a few dozen are earlier). Every cover has article metadata (id, date, URL, hubs, blog type, public counters) plus colour metrics computed from its pixels. Image classes come from `classes_final.tsv.gz` (manual labels plus model labels, with a `src` column). Images and article texts are not included, only links to them. The charts are the ones from the Habr article (`plots/article/`) and the exploratory charts. Data and charts are released under **CC BY 4.0**. The README below is in Russian; column names are in English.
 
-Статья на Хабре - скоро.
+Статья на Хабре - https://habr.com/ru/articles/1115302/.
 
 Репозиторий: https://github.com/ymik/habr_colorization
 
